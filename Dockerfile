@@ -1,4 +1,4 @@
-FROM netbirdio/netbird:0.85.0
+FROM netbirdio/netbird:0.85.1
 
 RUN apk add --no-cache jq
 
